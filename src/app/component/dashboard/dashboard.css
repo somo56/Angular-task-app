@@ -1,0 +1,71 @@
+
+.gradient-header {
+  background: linear-gradient(90deg, #a18cd1, #fbc2eb); /* Purple to pink */
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #160b53, #51333d); /* Dark blue to soft pink */
+  padding: 2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+.card-dark {
+  background: linear-gradient(135deg, #242463, #f48fb1); /* Dark blue to soft pink */
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+/* html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+.container.py-4.gradient-bg {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.row.justify-content-center {
+  height: 100%;
+  width: 100%;
+} */
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+.gradient-bg {
+  min-height: 100vh;       /* always at least full viewport height */
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+   height: 100%;
+  display: flex;
+  flex-direction: column; }
+
+.row.justify-content-center {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+}
+
+.custom-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  background-color: #343a40;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 1050;
+}
